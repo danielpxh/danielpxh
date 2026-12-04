@@ -2,7 +2,7 @@
 
 <div align="center">
   <h1>Hey, I'm Daniel👋 | Welcome to My GitHub Profile</h1>
-  <p><b>Software Engineer · Full Stack Developer · DevOps Engineer</b></p>
+  <p><b>Software Engineer · Full Stack Developer · AI Engineer · DevOps Engineer</b></p>
 
   <p>
     <a href="https://danielpoh.com"><img src="https://img.shields.io/badge/Portfolio-danielpoh.com-70A5FD?style=for-the-badge&logo=vercel&logoColor=white"/></a>
