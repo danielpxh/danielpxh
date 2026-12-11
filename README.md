@@ -18,7 +18,8 @@
 ┌───────────────────────────────────────────────────────────────────────────┐
 │  Name       : Daniel Poh                                                  │
 │  Status     : Eat, Sleep, Build, Repeat                                   │
-│  Role       : Software Engineer · Full-Stack Developer · DevOps Engineer  │
+│  Role       : Software Engineer · Full-Stack Developer · AI Engineer ·    │
+│               DevOps Engineer                                             │
 │  Location   : Malaysia 🇲🇾                                                 │
 │  Interests  : Software Engineering · Full-Stack Web Development · DevOps ·│
 │               Cloud Computing · Artificial Intelligence · Cybersecurity · │
@@ -118,4 +119,3 @@
   <a href="https://api.badgr.io/public/collections/893ec64ccf82485bb85176862222c0e2"><img src="https://img.shields.io/badge/Badgr-Collection-006EFF?style=for-the-badge&logoColor=white"/></a>
 </p>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,50:1a1a2e,100:0d1117&height=100&section=footer" width="100%"/>
- 
