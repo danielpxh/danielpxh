@@ -1,0 +1,31 @@
+name: Daily commit
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # every day at 03:00 UTC
+  workflow_dispatch:       # allows a manual run from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  commit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Append today's date to daily-log.md and push
+        env:
+          COMMIT_EMAIL: ${{ vars.COMMIT_EMAIL }}
+        run: |
+          git config user.name "zephrous"
+          git config user.email "$COMMIT_EMAIL"
+          TODAY=$(date -u +%Y-%m-%d)
+          echo "- $TODAY" >> daily-log.md
+          git add daily-log.md
+          if git diff --cached --quiet; then
+            echo "Already logged today, nothing to commit."
+            exit 0
+          fi
+          git commit -m "Daily log $TODAY"
+          git push

@@ -1,7 +1,7 @@
 # https://github.com/Platane/snk
 # https://dev.to/mishmanners/how-to-enable-github-actions-on-your-profile-readme-for-a-contribution-graph-4l66
 
-name: generate animation
+name: Generate contribution snake
 
 on:
   # run automatically every 24 hours
