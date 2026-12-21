@@ -8,7 +8,7 @@
     <a href="https://danielpoh.com"><img src="https://img.shields.io/badge/Portfolio-danielpoh.com-70A5FD?style=for-the-badge&logo=vercel&logoColor=white"/></a>
   </p>
 
-  <img src="https://komarev.com/ghpvc/?username=TheDaniel3131&label=Profile+Views&color=70A5FD&style=flat-square" alt="profile views"/> 
+  <img src="https://komarev.com/ghpvc/?username=danielpxh&label=Profile+Views&color=70A5FD&style=flat-square" alt="profile views"/> 
   <!-- Was 3406 profile views, but I rebranded to 'danielpxh'-->
 </div>
 
@@ -41,6 +41,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
 
