@@ -22,8 +22,9 @@
 │               DevOps Engineer                                             │
 │  Location   : Malaysia 🇲🇾                                                 │
 │  Interests  : Software Engineering · Full-Stack Web Development · DevOps ·│
-│               Cloud Computing · Artificial Intelligence · Cybersecurity · │
-│               Data Analytics · Blockchain · Web3 · UI/UX Design           │
+│               Cloud Computing · Artificial Intelligence · Game Development│
+│               Cybersecurity · Data Analytics · Blockchain · Web3 ·        │
+│               UI/UX Design                                                │
 └───────────────────────────────────────────────────────────────────────────┘
 ```
 
